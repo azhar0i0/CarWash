@@ -17,8 +17,14 @@ export default function BestWashSection() {
 
   const itemVariants = {
     hidden: { y: 30, opacity: 0 },
-    visible: { y: 0, opacity: 1, transition: { duration: 0.8, ease: [0.16, 1, 0.3, 1] } }
-  };
+    visible: {
+        y: 0,
+        opacity: 1,
+        transition: {
+            duration: 0.8,
+        },
+    },
+};
 
   return (
     <section className="relative w-full bg-[#f6f6f7] overflow-hidden min-h-[500px] md:min-h-[600px] flex items-center font-sans z-0">
